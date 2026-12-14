@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site is a single landing page in src/routes/index.tsx with hash sections; images are CDN asset pointers in src/assets. Why: one-page business site as briefed.
+- Estimate form inserts directly into public.estimate_requests (anon insert-only RLS, no reads). Why: no sign-in; submissions stay private.
